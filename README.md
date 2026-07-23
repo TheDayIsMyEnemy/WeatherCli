@@ -4,7 +4,7 @@ WeatherCli is a simple tool that allows you to retrieve weather data using the [
 
 ## Installation
 
-To install WeatherCli, you need to download the [.NET 8.0 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/8.0). Once installed, run the following command:
+To install WeatherCli, you need to download the [.NET 10.0 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/10.0). Once installed, run the following command:
 
 ```bash
 dotnet tool install -g weathercli
